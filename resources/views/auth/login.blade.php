@@ -4,13 +4,13 @@
 
     <div class="auth-bg">
         <div class="auth-card">
-            {{-- Logo --}}
-            <a href="{{ localized_route('home') }}" class="block text-center mb-6">
-                <img src="{{ asset('assets/images/logo-atz.png') }}" alt="Logo ATZ" class="auth-logo">
-            </a>
-
-            <h2 class="auth-title">Connexion</h2>
-            <p class="auth-subtitle">Heureux de vous revoir parmi nous</p>
+            <div class="logo-container">
+                {{-- Logo --}}
+                <a href="{{ localized_route('home') }}" class="block text-center mb-6">
+                    <img src="{{ asset('assets/images/logo.jpg') }}" alt="Logo ATZ" class="auth-logo">
+                </a>
+                <h2>Akany Tia Zaza ADMIN_PAGE</h2>
+            </div>
 
             <!-- Session Status -->
             <x-auth-session-status class="mb-4" :status="session('status')" />
@@ -43,11 +43,11 @@
                         <span class="ms-2 text-sm text-gray-600">{{ __('Se souvenir de moi') }}</span>
                     </label>
 
-                    @if (Route::has('password.request'))
+                    {{-- @if (Route::has('password.request'))
                         <a class="auth-link text-sm" href="{{ route('password.request') }}">
                             {{ __('Mot de passe oublié ?') }}
                         </a>
-                    @endif
+                    @endif --}}
                 </div>
 
                 <div class="mt-6">
@@ -58,7 +58,7 @@
 
                 <div class="text-center mt-6 text-sm text-gray-600">
                     Pas encore de compte ?
-                    <a href="{{ route('register') }}" class="auth-link font-semibold">S'inscrire</a>
+                    <a href="{{ route('login') }}" class="auth-link font-semibold">S'inscrire</a>
                 </div>
             </form>
         </div>

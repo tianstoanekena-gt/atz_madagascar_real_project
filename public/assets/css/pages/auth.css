@@ -1,0 +1,9 @@
+.auth-logo{
+    width: 150px;
+    justify-content: center;
+}
+
+.logo-container{
+    display: flex;
+    align-items:center;
+}
